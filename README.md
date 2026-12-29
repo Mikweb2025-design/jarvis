@@ -1,5 +1,9 @@
 # J.A.R.V.I.S -- Just A Rather Very Intelligent System
 
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-0070BA?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=info%40daniele-michelin.com&currency_code=EUR&no_recurring=1)
+
+If this project helps you, you can support it with a **one-time donation** via PayPal (info@daniele-michelin.com). No subscription.
+
 ## Overview
 
 J.A.R.V.I.S is a cyberpunk-themed AI assistant for macOS, designed as a full-stack application with a Python/FastAPI backend and a Vite/TypeScript frontend. It provides multi-modal interaction through text, voice, vision, image generation, and music generation, with deep integration into macOS system controls and Home Assistant smart home automation. The system is multilingual, supporting Italian, German, and English.
